@@ -1,11 +1,12 @@
 # modul-3
 vertex dan teori graf
 
-
+# Studi kasus
 import networkx as nx
 import matplotlib.pyplot as plt
 
 G = nx.DiGraph()
+
 G.add_nodes_from(["Rumah", "Cafe", "Kampus"])
 
 G.add_edges_from([
@@ -36,4 +37,4 @@ nx.draw(
 
 plt.title("Graf Perjalanan Rumah - Cafe - Kampus - Rumah")
 
-plt.show()
+plt.show ()
