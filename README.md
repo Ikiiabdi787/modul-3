@@ -1,26 +1,15 @@
-# Matdis modul 3
-vertex dan teori graf
+# MODUL 3 - MATEMATIKA DISKRIT
 
-# Judul Studi kasus
-Penerapan Teori Graf untuk Menentukan Rute Perjalanan dari Rumah ke Kampus melalui Cafe dan kembali lagi ke rumah.
+NAMA : MUHAMMAD FIQRI ABDI RUKMANSYAH 
 
+KELAS : 1B
 
-# Rumusan Masalah
-Bagaimana menggambarkan perjalanan menggunakan teori graf?
+NIM : 260306029
+# PENGERTIAN
+Teori graf adalah cabang matematika yang mempelajari hubungan antarobjek melalui struktur bernama graf, yang terdiri dari simpul (vertex/node) sebagai objek dan sisi (edge) sebagai garis penghubungnya.
 
-Bagaimana menentukan vertex dan edge dalam perjalanan?
+Algoritma graf adalah serangkaian langkah terstruktur atau prosedur komputasi yang dijalankan pada graf untuk memecahkan masalah, seperti mencari rute terpendek (misalnya pada aplikasi peta), memeriksa konektivitas jaringan, atau mengoptimalkan aliran data.
 
-Bagaimana menampilkan rute perjalanan dalam bentuk gambar menggunakan Python?
-
-
-# Penyelesaian Studi Kasus
-
-Dalam kasus ini terdapat tiga titik lokasi:
-
-Rumah: sebagai titik awal perjalanan.
-
-Cafe: sebagai tempat persinggahan.
-
-Kampus: sebagai titik tujuan.
+Secara singkat: teori graf adalah peta dan aturannya, sedangkan algoritma graf adalah cara terbaik untuk menavigasi peta tersebut
 
 
