@@ -11,6 +11,4 @@ Teori graf adalah cabang matematika yang mempelajari hubungan antarobjek melalui
 
 Algoritma graf adalah serangkaian langkah terstruktur atau prosedur komputasi yang dijalankan pada graf untuk memecahkan masalah, seperti mencari rute terpendek (misalnya pada aplikasi peta), memeriksa konektivitas jaringan, atau mengoptimalkan aliran data.
 
-Secara singkat: teori graf adalah peta dan aturannya, sedangkan algoritma graf adalah cara terbaik untuk menavigasi peta tersebut
-
 
