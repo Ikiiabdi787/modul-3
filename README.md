@@ -2,7 +2,7 @@
 vertex dan teori graf
 
 # Judul Studi kasus
-Penerapan Teori Graf untuk Menentukan Rute Perjalanan dari Rumah ke Kampus melalui Cafe.
+Penerapan Teori Graf untuk Menentukan Rute Perjalanan dari Rumah ke Kampus melalui Cafe dan kembali lagi ke rumah.
 
 
 # Rumusan Masalah
